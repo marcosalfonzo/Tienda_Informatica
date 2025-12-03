@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="agregar.css">
+</head>
+<body>
+<h1 class="titulo-principal">"PAGINA DE STOCK"</h1>
+
+    <div class="contenedor">
+        <h2>agregar nuevo producto</h2>
+        <div class="cont-inputs">
+            <select name="tipo" id="tipo">
+                <option value="1">CPU</option>
+                <option value="2">GPU</option>
+                <option value="3">RAM</option>
+                <option value="4">PLACA BASE</option>
+                <option value="5">ALMACENAMIENTO</option>
+                <option value="6">FUENTE DE PODER</option>
+                <option value="7">GABINETE</option>
+                <option value="8">MONITOR</option>
+                <option value="9">TECLADO</option>
+                <option value="10">RATON</option>
+                <option value="11">AURICULARES</option>
+                <option value="12">IMPRESORA</option>
+                <option value="13">ESCANER</option>
+                <option value="14">ALTAVOCES</option>
+                <option value="15">WEBCAM</option>
+            </select>
+    
+            <input type="text" placeholder="modelo" id="modelo">
+            
+            <select name="marca" id="marca">
+                <option value="1">LOGITECH</option>
+                <option value="2">INTEL</option>
+                <option value="3">AMD</option>
+                <option value="4">NVIDIA</option>
+                <option value="5">CORSAIR</option>
+                <option value="6">ASUS</option>
+                <option value="7">SAMSUNG</option>
+                <option value="8">EPSON</option>
+                <option value="9">RAZER</option>
+                <option value="10">HYPER X</option>
+                <option value="11">CANON</option>
+                <option value="12">G. SKILL</option>
+                <option value="13">WESTERN DIGITAL</option>
+                <option value="14">PHANTEKS</option>
+                <option value="15">MSI</option>
+                <option value="16">SEAGATE</option>
+                <option value="17">SEASONIC</option>
+                <option value="18">COOLER MASTER</option>
+                <option value="19">ACER</option>
+                <option value="20">FRACTAL DESING</option>
+                <option value="21">BENQ</option>
+                <option value="22">BROTHER</option>
+                <option value="23">LG</option>
+            </select>
+
+            <input type="text" placeholder="precio" id="precio">
+            <input type="text" placeholder="capacidad" id="capacidad">
+            <input type="text" placeholder="stock" id="stock">
+        </div>
+        <button id="boton-enviar">enviar</button>
+    </div>
+</body>
+<script src="agregar.js"></script>
+</html>

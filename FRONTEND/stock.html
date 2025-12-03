@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="cont-titulos">
+            <div class="titulos puntai" >ID</div>
+            <div class="titulos">TIPO</div>
+            <div class="titulos">MODELO</div>
+            <div class="titulos">MARCA</div>
+            <div class="titulos">PRECIO</div>
+            <div class="titulos">CAPACIDAD</div>
+            <div class="titulos puntad">STOCK</div>
+        </div>
+        <div class="cont-productos">
+            <div class="atributos puntai"></div>
+            <div class="atributos"></div>
+            <div class="atributos"></div>
+            <div class="atributos"></div>
+            <div class="atributos"></div>
+            <div class="atributos"></div>
+            <div class="atributos puntad"></div>
+        </div>
+        
+            
+    </div>
+
+
+    
+
+</body>
+<script>
+        'use strict';
+
+        window.addEventListener('DOMContentLoaded', _ =>{
+            mostrarProductos();
+        } );
+
+        async function mostrarProductos(){
+            const resultado = await fetch('http://localhost:7050/productos');
+            const datos = await resultado.json();
+            console.log(datos);
+
+            // Seleccioná el contenedor que ya está en tu HTML
+            const contenedorPadre = document.querySelector(".contenedor");
+
+
+            for(let i=0; i < datos.length; i++){
+
+            // Crear el contenedor de productos
+             const contProductos = document.createElement("div");
+            contProductos.className = "cont-productos";
+
+           
+            const atributo1 = document.createElement("div");
+            atributo1.className = "atributos";
+            atributo1.textContent = datos[i].id;
+            contProductos.appendChild(atributo1);
+
+            const atributo2 = document.createElement("div");
+            atributo2.className = "atributos";
+            atributo2.textContent = datos[i].tipo;
+            contProductos.appendChild(atributo2);
+
+            const atributo3 = document.createElement("div");
+            atributo3.className = "atributos";
+            atributo3.textContent = datos[i].modelo;
+            contProductos.appendChild(atributo3);
+
+            const atributo4 = document.createElement("div");
+            atributo4.className = "atributos";
+            atributo4.textContent = datos[i].marca;
+            contProductos.appendChild(atributo4);
+
+            const atributo5 = document.createElement("div");
+            atributo5.className = "atributos";
+            atributo5.textContent = datos[i].precio;
+            contProductos.appendChild(atributo5);
+
+            const atributo6 = document.createElement("div");
+            atributo6.className = "atributos";
+            atributo6.textContent = datos[i].capacidad;
+            contProductos.appendChild(atributo6);
+
+            const atributo7 = document.createElement("div");
+            atributo7.className = "atributos";
+            atributo7.textContent = datos[i].stock;
+            contProductos.appendChild(atributo7);
+
+            // Agregarlo dentro del div.contenedor
+            contenedorPadre.appendChild(contProductos);
+            }
+
+
+        }
+    </script>
+</html>

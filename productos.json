@@ -1,0 +1,902 @@
+[
+    {
+      "id": 1,
+      "tipo": "CPU",
+      "modelo": "Core i7",
+      "marca": "Intel",
+      "precio": 300,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 2,
+      "tipo": "GPU",
+      "modelo": "GeForce RTX 3080",
+      "marca": "NVIDIA",
+      "precio": 700,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 3,
+      "tipo": "RAM",
+      "modelo": "Vengeance LPX 16GB",
+      "marca": "Corsair",
+      "precio": 100,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 4,
+      "tipo": "Placa Base",
+      "modelo": "ROG Strix Z490-E",
+      "marca": "ASUS",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 5,
+      "tipo": "Almacenamiento",
+      "modelo": "970 EVO Plus 1TB",
+      "marca": "Samsung",
+      "precio": 150,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 6,
+      "tipo": "Fuente de Poder",
+      "modelo": "SuperNOVA 750 G5",
+      "marca": "EVGA",
+      "precio": 120,
+      "capacidad": "750W",
+      "stock": 70
+    },
+    {
+      "id": 7,
+      "tipo": "Gabinete",
+      "modelo": "H510",
+      "marca": "NZXT",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 8,
+      "tipo": "Monitor",
+      "modelo": "UltraSharp U2720Q",
+      "marca": "Dell",
+      "precio": 600,
+      "capacidad": "27\" 4K",
+      "stock": 20
+    },
+    {
+      "id": 9,
+      "tipo": "Teclado",
+      "modelo": "G Pro X",
+      "marca": "Logitech",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 10,
+      "tipo": "Ratón",
+      "modelo": "DeathAdder V2",
+      "marca": "Razer",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 11,
+      "tipo": "Auriculares",
+      "modelo": "Cloud II",
+      "marca": "HyperX",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 12,
+      "tipo": "Impresora",
+      "modelo": "LaserJet Pro M404dn",
+      "marca": "HP",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 13,
+      "tipo": "Escáner",
+      "modelo": "LiDE 400",
+      "marca": "Canon",
+      "precio": 120,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 14,
+      "tipo": "Altavoces",
+      "modelo": "G560 LIGHTSYNC",
+      "marca": "Logitech",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 15,
+      "tipo": "Webcam",
+      "modelo": "C920 HD Pro",
+      "marca": "Logitech",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 16,
+      "tipo": "CPU",
+      "modelo": "Ryzen 5 5600X",
+      "marca": "AMD",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 17,
+      "tipo": "GPU",
+      "modelo": "Radeon RX 6800",
+      "marca": "AMD",
+      "precio": 600,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 18,
+      "tipo": "RAM",
+      "modelo": "G.Skill Ripjaws V 16GB",
+      "marca": "G.Skill",
+      "precio": 100,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 19,
+      "tipo": "Placa Base",
+      "modelo": "TUF Gaming X570-Plus",
+      "marca": "ASUS",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 20,
+      "tipo": "Almacenamiento",
+      "modelo": "WD Blue 1TB",
+      "marca": "Western Digital",
+      "precio": 50,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 21,
+      "tipo": "Fuente de Poder",
+      "modelo": "RM750x",
+      "marca": "Corsair",
+      "precio": 130,
+      "capacidad": "750W",
+      "stock": 70
+    },
+    {
+      "id": 22,
+      "tipo": "Gabinete",
+      "modelo": "Phanteks Eclipse P400A",
+      "marca": "Phanteks",
+      "precio": 90,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 23,
+      "tipo": "Monitor",
+      "modelo": "LG 27UK850-W",
+      "marca": "LG",
+      "precio": 550,
+      "capacidad": "27\" 4K",
+      "stock": 20
+    },
+    {
+      "id": 24,
+      "tipo": "Teclado",
+      "modelo": "K95 RGB Platinum",
+      "marca": "Corsair",
+      "precio": 180,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 25,
+      "tipo": "Ratón",
+      "modelo": "G502 HERO",
+      "marca": "Logitech",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 26,
+      "tipo": "Auriculares",
+      "modelo": "G935",
+      "marca": "Logitech",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 27,
+      "tipo": "Impresora",
+      "modelo": "EcoTank ET-2720",
+      "marca": "Epson",
+      "precio": 300,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 28,
+      "tipo": "Escáner",
+      "modelo": "ScanSnap iX1500",
+      "marca": "Fujitsu",
+      "precio": 400,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 29,
+      "tipo": "Altavoces",
+      "modelo": "Z623",
+      "marca": "Logitech",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 30,
+      "tipo": "Webcam",
+      "modelo": "Brio 4K",
+      "marca": "Logitech",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 31,
+      "tipo": "CPU",
+      "modelo": "Core i5",
+      "marca": "Intel",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 32,
+      "tipo": "GPU",
+      "modelo": "GeForce GTX 1660",
+      "marca": "NVIDIA",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 33,
+      "tipo": "RAM",
+      "modelo": "HyperX Fury 16GB",
+      "marca": "HyperX",
+      "precio": 90,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 34,
+      "tipo": "Placa Base",
+      "modelo": "B450M PRO-VDH MAX",
+      "marca": "MSI",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 35,
+      "tipo": "Almacenamiento",
+      "modelo": "Seagate Barracuda 1TB",
+      "marca": "Seagate",
+      "precio": 50,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 36,
+      "tipo": "Fuente de Poder",
+      "modelo": "Seasonic S12III 650W",
+      "marca": "Seasonic",
+      "precio": 100,
+      "capacidad": "650W",
+      "stock": 70
+    },
+    {
+      "id": 37,
+      "tipo": "Gabinete",
+      "modelo": "Cooler Master MasterBox Q300L",
+      "marca": "Cooler Master",
+      "precio": 70,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 38,
+      "tipo": "Monitor",
+      "modelo": "Acer R271",
+      "marca": "Acer",
+      "precio": 200,
+      "capacidad": "27\" Full HD",
+      "stock": 20
+    },
+    {
+      "id": 39,
+      "tipo": "Teclado",
+      "modelo": "K55 RGB",
+      "marca": "Corsair",
+      "precio": 60,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 40,
+      "tipo": "Ratón",
+      "modelo": "M510",
+      "marca": "Logitech",
+      "precio": 30,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 41,
+      "tipo": "Auriculares",
+      "modelo": "G332",
+      "marca": "Logitech",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 42,
+      "tipo": "Impresora",
+      "modelo": "PIXMA G6020",
+      "marca": "Canon",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 43,
+      "tipo": "Escáner",
+      "modelo": "DS-320",
+      "marca": "Epson",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 44,
+      "tipo": "Altavoces",
+      "modelo": "Z313",
+      "marca": "Logitech",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 45,
+      "tipo": "Webcam",
+      "modelo": "C270 HD",
+      "marca": "Logitech",
+      "precio": 50,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 46,
+      "tipo": "CPU",
+      "modelo": "Ryzen 7 5800X",
+      "marca": "AMD",
+      "precio": 350,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 47,
+      "tipo": "GPU",
+      "modelo": "Radeon RX 6700 XT",
+      "marca": "AMD",
+      "precio": 500,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 48,
+      "tipo": "RAM",
+      "modelo": "G.Skill Trident Z RGB 16GB",
+      "marca": "G.Skill",
+      "precio": 120,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 49,
+      "tipo": "Placa Base",
+      "modelo": "ROG Strix B550-F Gaming",
+      "marca": "ASUS",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 50,
+      "tipo": "Almacenamiento",
+      "modelo": "Samsung 970 EVO 1TB",
+      "marca": "Samsung",
+      "precio": 150,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 51,
+      "tipo": "Fuente de Poder",
+      "modelo": "Corsair RM650x",
+      "marca": "Corsair",
+      "precio": 120,
+      "capacidad": "650W",
+      "stock": 70
+    },
+    {
+      "id": 52,
+      "tipo": "Gabinete",
+      "modelo": "Fractal Design Meshify C",
+      "marca": "Fractal Design",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 53,
+      "tipo": "Monitor",
+      "modelo": "BenQ PD2700U",
+      "marca": "BenQ",
+      "precio": 500,
+      "capacidad": "27\" 4K",
+      "stock": 20
+    },
+    {
+      "id": 54,
+      "tipo": "Teclado",
+      "modelo": "Razer BlackWidow Lite",
+      "marca": "Razer",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 55,
+      "tipo": "Ratón",
+      "modelo": "Razer Basilisk V2",
+      "marca": "Razer",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 56,
+      "tipo": "Auriculares",
+      "modelo": "Razer Kraken X",
+      "marca": "Razer",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 57,
+      "tipo": "Impresora",
+      "modelo": "MFC-J995DW",
+      "marca": "Brother",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 58,
+      "tipo": "Escáner",
+      "modelo": "Epson Perfection V600",
+      "marca": "Epson",
+      "precio": 300,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 59,
+      "tipo": "Altavoces",
+      "modelo": "Z506",
+      "marca": "Logitech",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 60,
+      "tipo": "Webcam",
+      "modelo": "C920S HD Pro",
+      "marca": "Logitech",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 61,
+      "tipo": "CPU",
+      "modelo": "Core i3",
+      "marca": "Intel",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 62,
+      "tipo": "GPU",
+      "modelo": "GeForce GTX 1650",
+      "marca": "NVIDIA",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 63,
+      "tipo": "RAM",
+      "modelo": "Crucial Ballistix 16GB",
+      "marca": "Crucial",
+      "precio": 90,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 64,
+      "tipo": "Placa Base",
+      "modelo": "B450M-A PRO MAX",
+      "marca": "MSI",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 65,
+      "tipo": "Almacenamiento",
+      "modelo": "Toshiba X300 1TB",
+      "marca": "Toshiba",
+      "precio": 50,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 66,
+      "tipo": "Fuente de Poder",
+      "modelo": "Thermaltake Smart 600W",
+      "marca": "Thermaltake",
+      "precio": 70,
+      "capacidad": "600W",
+      "stock": 70
+    },
+    {
+      "id": 67,
+      "tipo": "Gabinete",
+      "modelo": "Deepcool Matrexx 30",
+      "marca": "Deepcool",
+      "precio": 50,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 68,
+      "tipo": "Monitor",
+      "modelo": "Samsung LC27F398FWNXZA",
+      "marca": "Samsung",
+      "precio": 250,
+      "capacidad": "27\" Full HD",
+      "stock": 20
+    },
+    {
+      "id": 69,
+      "tipo": "Teclado",
+      "modelo": "K55 RGB PRO",
+      "marca": "Corsair",
+      "precio": 70,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 70,
+      "tipo": "Ratón",
+      "modelo": "G203 LIGHTSYNC",
+      "marca": "Logitech",
+      "precio": 40,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 71,
+      "tipo": "Auriculares",
+      "modelo": "G332 LIGHTSYN",
+      "marca": "Logitech",
+      "precio": 60,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 72,
+      "tipo": "Impresora",
+      "modelo": "HL-L2350DW",
+      "marca": "Brother",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 73,
+      "tipo": "Escáner",
+      "modelo": "WorkForce ES-400",
+      "marca": "Epson",
+      "precio": 200,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 74,
+      "tipo": "Altavoces",
+      "modelo": "Z313 Speaker System",
+      "marca": "Logitech",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 75,
+      "tipo": "Webcam",
+      "modelo": "C270 HD Webcam",
+      "marca": "Logitech",
+      "precio": 40,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 76,
+      "tipo": "CPU",
+      "modelo": "Ryzen 3 3100",
+      "marca": "AMD",
+      "precio": 120,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 77,
+      "tipo": "GPU",
+      "modelo": "Radeon RX 550",
+      "marca": "AMD",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 78,
+      "tipo": "RAM",
+      "modelo": "Patriot Viper 4 16GB",
+      "marca": "Patriot",
+      "precio": 80,
+      "capacidad": "16GB",
+      "stock": 80
+    },
+    {
+      "id": 79,
+      "tipo": "Placa Base",
+      "modelo": "A320M-HDV",
+      "marca": "ASRock",
+      "precio": 60,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 80,
+      "tipo": "Almacenamiento",
+      "modelo": "ADATA SU800 1TB",
+      "marca": "ADATA",
+      "precio": 60,
+      "capacidad": "1TB",
+      "stock": 60
+    },
+    {
+      "id": 81,
+      "tipo": "Fuente de Poder",
+      "modelo": "EVGA 600 W1",
+      "marca": "EVGA",
+      "precio": 60,
+      "capacidad": "600W",
+      "stock": 70
+    },
+    {
+      "id": 82,
+      "tipo": "Gabinete",
+      "modelo": "Thermaltake Versa H15",
+      "marca": "Thermaltake",
+      "precio": 40,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 83,
+      "tipo": "Monitor",
+      "modelo": "ASUS VS228H-P",
+      "marca": "ASUS",
+      "precio": 150,
+      "capacidad": "21.5\" Full HD",
+      "stock": 20
+    },
+    {
+      "id": 84,
+      "tipo": "Teclado",
+      "modelo": "K50 RGB",
+      "marca": "Corsair",
+      "precio": 50,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 85,
+      "tipo": "Ratón",
+      "modelo": "M510 Wireless Mouse",
+      "marca": "Logitech",
+      "precio": 25,
+      "capacidad": "N/A",
+      "stock": 60
+    },
+    {
+      "id": 86,
+      "tipo": "Auriculares",
+      "modelo": "G231 Prodigy Gaming Headset",
+      "marca": "Logitech",
+      "precio": 50,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 87,
+      "tipo": "Impresora",
+      "modelo": "PIXMA TS8320",
+      "marca": "Canon",
+      "precio": 180,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 88,
+      "tipo": "Escáner",
+      "modelo": "DS-320",
+      "marca": "Epson",
+      "precio": 250,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 89,
+      "tipo": "Altavoces",
+      "modelo": "Z313 Speaker System",
+      "marca": "Logitech",
+      "precio": 80,
+      "capacidad": "N/A",
+      "stock": 20
+    },
+    {
+      "id": 90,
+      "tipo": "Webcam",
+      "modelo": "C270 HD Webcam",
+      "marca": "Logitech",
+      "precio": 40,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 91,
+      "tipo": "CPU",
+      "modelo": "Core i9",
+      "marca": "Intel",
+      "precio": 500,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 92,
+      "tipo": "GPU",
+      "modelo": "GeForce RTX 3090",
+      "marca": "NVIDIA",
+      "precio": 1500,
+      "capacidad": "N/A",
+      "stock": 30
+    },
+    {
+      "id": 93,
+      "tipo": "RAM",
+      "modelo": "Corsair Vengeance LPX 32GB",
+      "marca": "Corsair",
+      "precio": 200,
+      "capacidad": "32GB",
+      "stock": 80
+    },
+    {
+      "id": 94,
+      "tipo": "Placa Base",
+      "modelo": "ROG Strix Z490-E Gaming",
+      "marca": "ASUS",
+      "precio": 300,
+      "capacidad": "N/A",
+      "stock": 40
+    },
+    {
+      "id": 95,
+      "tipo": "Almacenamiento",
+      "modelo": "Samsung 970 EVO Plus 2TB",
+      "marca": "Samsung",
+      "precio": 300,
+      "capacidad": "2TB",
+      "stock": 60
+    },
+    {
+      "id": 96,
+      "tipo": "Fuente de Poder",
+      "modelo": "Corsair RM850x",
+      "marca": "Corsair",
+      "precio": 150,
+      "capacidad": "850W",
+      "stock": 70
+    },
+    {
+      "id": 97,
+      "tipo": "Gabinete",
+      "modelo": "NZXT H510 Elite",
+      "marca": "NZXT",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 90
+    },
+    {
+      "id": 98,
+      "tipo": "Monitor",
+      "modelo": "Dell UltraSharp U2720Q",
+      "marca": "Dell",
+      "precio": 700,
+      "capacidad": "27\" 4K",
+      "stock": 20
+    },
+    {
+      "id": 99,
+      "tipo": "Teclado",
+      "modelo": "Logitech G Pro Mechanical Gaming Keyboard",
+      "marca": "Logitech",
+      "precio": 150,
+      "capacidad": "N/A",
+      "stock": 50
+    },
+    {
+      "id": 100,
+      "tipo": "Ratón",
+      "modelo": "Razer Naga Trinity",
+      "marca": "Razer",
+      "precio": 100,
+      "capacidad": "N/A",
+      "stock": 60
+    }
+  ]

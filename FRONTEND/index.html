@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1 class="titulo-principal">"PAGINA DE STOCK"</h1>
+    
+    <section class="cont-buscador">
+        <h2 class="buscador">BUSCAR UN PRODUCTO</h2>
+        
+       
+        <input type="text" class="text-busqueda" placeholder="Escribir nombre del producto" id="buscador"> 
+        <input type="button" value="BUSCAR" class="boton-busqueda" id="boton">
+    </section>
+    <section class="cont-resultados">
+        <div class="cont-titulo-resultados">
+           <h2 class="titulo-resultados" >RESULTADOS ENCONTRADOS</h2> 
+        </div>
+        
+        <div class="resultados" id="resultado">
+            <div class="cont-titulos">
+                <div class="titulos puntai" >ID</div>
+                <div class="titulos">TIPO</div>
+                <div class="titulos">MODELO</div>
+                <div class="titulos">MARCA</div>
+                <div class="titulos">PRECIO</div>
+                <div class="titulos">CAPACIDAD</div>
+                <div class="titulos puntad">STOCK</div>
+            </div>
+            <div class="cont-atrivutos">
+                <div class="atrivutos puntai" id="id"></div>
+                <div class="atrivutos" id="tipo"></div>
+                <div class="atrivutos" id="modelo"></div>
+                <div class="atrivutos" id="marca"></div>
+                <div class="atrivutos" id="precio"></div>
+                <div class="atrivutos" id="capacidad"></div>
+                <div class="atrivutos puntad" id="stock"></div>
+            </div>
+            <div class="cont-opciones">
+                <div class="boton-opciones" id="modificar">MODIFICAR</div>
+                <div class="boton-opciones" id="eliminar">ELIMINAR</div>
+            </div>
+        </div>
+    </section>
+    
+</body>
+<script src="index.js"></script>
+</html>
